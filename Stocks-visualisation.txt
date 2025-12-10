@@ -1,0 +1,59 @@
+Line plot of Close price over Date (per stock, color-coded by Name).
+
+Overlay Open, High, Low, Close in a single plot with distinct styles.
+
+Candlestick-style OHLC plot using Matplotlib.
+
+Volume bars beneath Close line chart (dual-axis plot).
+
+Moving averages overlay (20-day, 50-day SMA) on Close chart.
+
+Daily return (%) line plot for each stock.
+
+Volatility plot (rolling standard deviation) as shaded area.
+
+Compare Close prices of multiple stocks in one figure.
+
+Highlight max/min Close points with scatter annotations.
+
+Heatmap of trading days (calendar-like Close values).
+
+Histogram of daily returns (per stock, with KDE overlay).
+
+Boxplot of Volume per stock.
+
+Violin plot of Open vs Close grouped by stock.
+
+Scatter plot of High vs Low prices (trend cloud).
+
+Pairplot (Seaborn) of OHLCV features for exploratory view.
+
+Correlation heatmap of Open, High, Low, Close, Volume.
+
+Jointplot of Volume vs Close with regression line.
+
+Density plot of daily returns.
+
+Barplot of average monthly return by stock.
+
+Swarmplot of Volume distribution grouped by year.
+
+Lag plot of Close prices to detect autocorrelation.
+
+Rolling correlation between Open and Close (line plot).
+
+Seaborn FacetGrid of Close vs Date per stock.
+
+Cumulative return line chart per stock.
+
+Bubble chart (Volume vs Close, bubble size = High-Low spread).
+
+2D KDE plot (Volume vs Close).
+
+Annotated breakout points (when Close > previous High).
+
+Heatmap of monthly avg Close (pivoted year × month).
+
+Trendline regression fit (Close vs Date index).
+
+Dual-axis plot of Volume (bar) and Close (line) for each stock.

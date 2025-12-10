@@ -1,0 +1,59 @@
+Parse Date column as datetime and set as index.
+
+Check and handle missing values, filling or interpolating where needed.
+
+Get top 5 and bottom 5 rows using both Pandas and NumPy.
+
+Summary statistics for each numeric column (describe(), min, max, etc.).
+
+Calculate daily return percentage using Close prices.
+
+Add moving averages (5, 10, 20-day SMA/EMA).
+
+Volatility index using rolling standard deviation of Close.
+
+Correlation matrix between Open, High, Low, Close, Volume.
+
+Maximum drawdown per stock.
+
+Identify days with Volume > 90th percentile.
+
+Filter rows where Close > Open and volume is in top 25%.
+
+Group by stock Name and calculate average returns per month.
+
+Count of up/down days per stock.
+
+Get top N days with highest gain/loss (Close - Open).
+
+Compare max High vs Close price per stock.
+
+Find number of trading days per year/month.
+
+Resample to monthly and compute OHLC per stock.
+
+Extract rows where price gap (High - Low) > 5%.
+
+Using NumPy, find date where each stock hit highest Close.
+
+Using Pandas, rank days with largest volume spikes.
+
+Compute RSI (Relative Strength Index) using NumPy.
+
+Compute MACD (Moving Average Convergence Divergence).
+
+Rolling correlation between Open and Close.
+
+Detect bullish/bearish engulfing patterns using OHLC logic.
+
+Find gaps in trading (non-consecutive dates) using index diff.
+
+Compute cumulative returns per stock.
+
+Normalize OHLC prices to base=100 for comparative view.
+
+Using NumPy, calculate Sharpe ratio per stock.
+
+Identify top 3 stocks with highest average monthly return.
+
+Detect trend reversals using price crossing moving average.
